@@ -1,1 +1,0 @@
-/home/hiba/ros2_echo_robot/build/echo_robot/launch/echo_robot.launch.py

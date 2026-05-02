@@ -1,6 +1,0 @@
-[2026-05-02 15:41:44] CMD: avance 2.0
-[2026-05-02 15:41:44] RESPONSE: linear.x=2.00, angular.z=0.00
-[2026-05-02 15:41:46] CMD: tourne_gauche 1.5
-[2026-05-02 15:41:46] RESPONSE: linear.x=0.00, angular.z=1.50
-[2026-05-02 15:41:47] CMD: stop
-[2026-05-02 15:41:47] RESPONSE: linear.x=0.00, angular.z=0.00

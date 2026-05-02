@@ -1,6 +1,0 @@
-source;share/echo_robot/hook/pythonpath.ps1
-source;share/echo_robot/hook/pythonpath.dsv
-source;share/echo_robot/hook/pythonpath.sh
-source;../../build/echo_robot/share/echo_robot/hook/pythonpath_develop.ps1
-source;../../build/echo_robot/share/echo_robot/hook/pythonpath_develop.dsv
-source;../../build/echo_robot/share/echo_robot/hook/pythonpath_develop.sh
