@@ -1,0 +1,3 @@
+[console_scripts]
+cmd_parser = echo_robot.cmd_parser:main
+logger_node = echo_robot.logger_node:main
